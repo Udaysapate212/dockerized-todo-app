@@ -1,0 +1,5 @@
+Purpose of this file:
+
+This file is used to verify Jenkins CI/CD pipeline triggering.
+Any change pushed to the repository should automatically
+trigger a Jenkins build via GitHub webhook.
