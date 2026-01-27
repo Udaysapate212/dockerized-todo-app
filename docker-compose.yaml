@@ -3,6 +3,7 @@ version: '3.9'
 services:
   web:
     build: .
+    image: django-todo-deployment-web
     ports:
       - "8001:8000"
     restart: unless-stopped
